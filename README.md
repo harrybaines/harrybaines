@@ -16,7 +16,7 @@ Feel free to check out my [personal site](https://www.harrybaines.dev) to read m
 - [harrybaines/YT-to-text](https://github.com/harrybaines/gradio-whisper) - Transcribe a YouTube video URL to text using the OpenAI Whisper model.
 - [harrybaines/ai avatars](https://github.com/harrybaines/ai-avatar-generator) - Custom Dreambooth Stable Diffusion model trained on my face.
 - [harrybaines/torchgpt](https://github.com/harrybaines/torchgpt) - PyTorch code generator.
-- [harrybaines/create-ai-stack](https://www.create-ai-stack.dev/) - CLI tool to scaffold full-stack AI apps (archived).
+- [harrybaines/create-ai-stack](https://github.com/harrybaines/create-ai-stack) - CLI tool to scaffold full-stack AI apps (archived).
 - [harrybaines/brewkit](https://github.com/harrybaines/brewkit-landing) - Modern Next.js starter kit (archived).
 
 Misc:
