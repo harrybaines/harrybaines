@@ -1,23 +1,26 @@
 ### Hiya! 👋
 
-- I'm Harry, a developer from the UK 🇬🇧.
-- I build full-stack apps, AI integrations, dev tools and terminal stuff.
-- I mainly use TypeScript, Python and Go.
+- I'm Harry, an Applied AI Engineer from the UK 🇬🇧.
+- I work at the intersection of the software and applied AI domains.
+- I build and work with full-stack apps, LLM's, AI integrations and dev tools.
+- I mainly use Python and TypeScript.
 - I build all kinds of software, hack around in the terminal, and love learning new stuff.
 
-Feel free to check out my [personal site](https://www.harrybaines.dev) to read more about me, or check out my dotfiles [here](https://github.com/harrybaines/dotfiles).
+Feel free to check out my [personal site](https://www.harrybaines.dev) to read more about me, or check out my [dotfiles](https://github.com/harrybaines/dotfiles) if you're nosy!
 
 🧑‍💻 Things I've created:
 
 - [archtms](https://archtms.vercel.app) - Architect management system I built and sold to a large architecture firm.
 - [harrybaines/portfolio](https://github.com/harrybaines/portfolio) - Personal portfolio site.
-- [harrybaines/create-ai-stack](https://www.create-ai-stack.dev/) - CLI tool to scaffold full-stack AI apps.
-- [harrybaines/brewkit](https://github.com/harrybaines/brewkit-landing) - Modern Next.js starter kit (coming soon).
 - [harrybaines/lovable-clone](https://github.com/harrybaines/lovable-clone) - Lovable clone to build websites with AI.
+- [harrybaines/YT-to-text](https://github.com/harrybaines/gradio-whisper) - Transcribe a YouTube video URL to text using the OpenAI Whisper model.
 - [harrybaines/ai avatars](https://github.com/harrybaines/ai-avatar-generator) - Custom Dreambooth Stable Diffusion model trained on my face.
 - [harrybaines/torchgpt](https://github.com/harrybaines/torchgpt) - PyTorch code generator.
+- [harrybaines/create-ai-stack](https://www.create-ai-stack.dev/) - CLI tool to scaffold full-stack AI apps (archived).
+- [harrybaines/brewkit](https://github.com/harrybaines/brewkit-landing) - Modern Next.js starter kit (archived).
+
+Misc:
 - [harrybaines/ext2-go](https://github.com/harrybaines/ext2-go) - Linux filesystem partition parser using Go.
-- [harrybaines/YT-to-text](https://github.com/harrybaines/gradio-whisper) - Transcribe a YouTube video URL to text using the OpenAI Whisper model.
 - [harrybaines/Quark](https://github.com/harrybaines/Quark) - Declarative programming language for smart contracts built with Go.
 
 📄 OS contributions:
@@ -31,15 +34,16 @@ Feel free to check out my [personal site](https://www.harrybaines.dev) to read m
 📚 Things I'm learning:
 
 - 🔤 Languages: Rust, Advanced Go
-- 🛠️ Frameworks and Tools: Vercel's AI SDK, RAG, Terraform, Kubernetes
-- ☁️ Cloud: AWS CDK, AWS Certified Cloud Practitioner certification
+- 🛠️ Frameworks and Tools: LangChain, MLFlow/ZenML, Vercel's AI SDK, Terraform, Kubernetes
+- ☁️ Cloud: AWS Certified Cloud Practitioner certification
 - 📝 Misc: Building a homelab, Advanced Linux concepts
 
 💻 Dev setup:
 
-- Wezterm w/neovim, tmux, and avante.nvim for AI
-- Zen browser
-- Obsidian PARA second brain
+- Claude Code (obviously!)
+- Ghostty w/neovim, tmux, lazygit
+- Dia browser
+- Droplet (custom built productivity app to access PARA second brain)
 
 📔 My principles
 
